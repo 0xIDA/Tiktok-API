@@ -1,0 +1,29 @@
+{
+  "name": "tiktok-user-info-api",
+  "version": "1.0.0",
+  "description": "Open-source API to fetch TikTok user profile info by username. Scrape-only, no auth, deploys to Vercel, Netlify, Cloudflare Workers, Docker, Nginx, and local.",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "worker": "wrangler dev"
+  },
+  "keywords": [
+    "tiktok",
+    "api",
+    "scraper",
+    "user-info",
+    "profile",
+    "serverless",
+    "cloudflare-workers",
+    "vercel",
+    "netlify"
+  ],
+  "author": "0xIDA",
+  "license": "MIT",
+  "dependencies": {}
+}

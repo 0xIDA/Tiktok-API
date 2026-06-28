@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/user",
+      "destination": "/api/vercel.js"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+name = "tiktok-user-info-api"
+main = "worker/index.js"
+compatibility_date = "2024-09-01"
+
+# No bindings required — this worker makes outbound fetch calls only.
